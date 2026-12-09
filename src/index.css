@@ -22,3 +22,9 @@
 
 html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
 body { @apply bg-cream-100 text-choco-700 font-sans antialiased; }
+
+button:not(:disabled),
+[role='button'],
+a[href] {
+  cursor: pointer;
+}

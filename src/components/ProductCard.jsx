@@ -4,11 +4,16 @@ import QtyControl from './QtyControl'
 export default function ProductCard({ product, qty, onQty, onOpenImage }) {
   const { name, description, price, images, badge, bulk, unit } = product
   return (
-    <article className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-[0_8px_30px_-12px_rgba(75,42,32,0.25)] ring-1 ring-lilac-200/60 transition hover:-translate-y-0.5 hover:shadow-[0_14px_40px_-12px_rgba(126,78,156,0.35)]">
+    <article
+      onClick={onOpenImage}
+      className="group flex cursor-pointer flex-col overflow-hidden rounded-3xl bg-white shadow-[0_8px_30px_-12px_rgba(75,42,32,0.25)] ring-1 ring-lilac-200/60 transition hover:-translate-y-0.5 hover:shadow-[0_14px_40px_-12px_rgba(126,78,156,0.35)]">
       <button
         type="button"
-        onClick={onOpenImage}
-        className="relative aspect-[4/3] overflow-hidden bg-cream-200"
+        onClick={(e) => {
+          e.stopPropagation()
+          onOpenImage()
+        }}
+        className="relative aspect-[4/3] cursor-pointer overflow-hidden bg-cream-200"
         aria-label={`Ver foto de ${name}`}
       >
         <img
@@ -37,7 +42,7 @@ export default function ProductCard({ product, qty, onQty, onOpenImage }) {
             🎉 {bulk.label}
           </p>
         )}
-        <div className="mt-auto flex items-center justify-between pt-3">
+        <div className="mt-auto flex cursor-default items-center justify-between pt-3" onClick={(e) => e.stopPropagation()}>
           <p className="text-2xl font-extrabold text-lilac-600">
             {formatBRL(price)}
             {(bulk || unit) && <span className="ml-1 text-sm font-semibold text-choco-500">/{unit || 'un.'}</span>}
