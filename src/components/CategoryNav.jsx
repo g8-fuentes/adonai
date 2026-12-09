@@ -23,8 +23,14 @@ export default function CategoryNav({ categories, cartCount = 0, onOpenCart }) {
         stuck ? 'bg-lilac-500/95 shadow-lg shadow-lilac-700/20' : 'bg-cream-100/85'
       }`}
     >
-      <div className="mx-auto flex max-w-6xl items-center gap-2.5 px-4 py-3 sm:px-6">
-        <ul className="flex min-w-0 flex-1 gap-2 overflow-x-auto [scrollbar-width:none]">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-2.5 px-4 py-3 sm:flex-nowrap sm:px-6">
+        <span
+          className={`flex-1 font-script text-3xl leading-none sm:hidden ${stuck ? 'text-white' : 'invisible'}`}
+          aria-hidden
+        >
+          Doces Adonai
+        </span>
+        <ul className="order-last -mx-4 flex min-w-0 basis-[calc(100%+2rem)] gap-2 overflow-x-auto px-4 [scrollbar-width:none] sm:order-none sm:mx-0 sm:flex-1 sm:basis-auto sm:px-0">
           {categories.map((c) => (
             <li key={c.id} className="shrink-0">
               <a
