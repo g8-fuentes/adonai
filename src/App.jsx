@@ -43,7 +43,7 @@ export default function App() {
   return (
     <div className="min-h-dvh pb-28">
       <Header />
-      <CategoryNav categories={categories} />
+      <CategoryNav categories={categories} cartCount={count} onOpenCart={() => setCartOpen(true)} />
 
       <main className="mx-auto max-w-6xl px-4 sm:px-6">
         {categories.map((cat) => {

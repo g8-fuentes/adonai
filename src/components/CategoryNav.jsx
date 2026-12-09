@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { WHATSAPP_CONTACT_LINK } from '../data/menu'
 import WhatsAppIcon from './WhatsAppIcon'
 
-export default function CategoryNav({ categories }) {
+export default function CategoryNav({ categories, cartCount = 0, onOpenCart }) {
   const ref = useRef(null)
   const [stuck, setStuck] = useState(false)
 
@@ -23,7 +23,7 @@ export default function CategoryNav({ categories }) {
         stuck ? 'bg-lilac-500/95 shadow-lg shadow-lilac-700/20' : 'bg-cream-100/85'
       }`}
     >
-      <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3 sm:px-6">
+      <div className="mx-auto flex max-w-6xl items-center gap-2.5 px-4 py-3 sm:px-6">
         <ul className="flex min-w-0 flex-1 gap-2 overflow-x-auto [scrollbar-width:none]">
           {categories.map((c) => (
             <li key={c.id} className="shrink-0">
@@ -37,6 +37,24 @@ export default function CategoryNav({ categories }) {
             </li>
           ))}
         </ul>
+        <button
+          type="button"
+          onClick={() => cartCount > 0 && onOpenCart()}
+          aria-label={cartCount > 0 ? `Ver pedido (${cartCount} ${cartCount === 1 ? 'item' : 'itens'})` : 'Carrinho vazio'}
+          title={cartCount > 0 ? 'Ver pedido' : 'Seu carrinho está vazio'}
+          className={`relative grid h-9 w-9 shrink-0 place-items-center rounded-full bg-white text-lilac-700 shadow-md ring-1 ring-lilac-300 transition hover:bg-lilac-100 ${cartCount > 0 ? '' : 'opacity-80'}`}
+        >
+          <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+            <circle cx="9" cy="20" r="1.5" />
+            <circle cx="18" cy="20" r="1.5" />
+            <path d="M2.5 3h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.9a1.5 1.5 0 0 0 1.5-1.1L21.5 7H6" />
+          </svg>
+          {cartCount > 0 && (
+            <span className="absolute -right-1.5 -top-1.5 grid h-5 min-w-5 place-items-center rounded-full bg-choco-700 px-1 text-[11px] font-extrabold text-white ring-2 ring-white">
+              {cartCount}
+            </span>
+          )}
+        </button>
         <a
           href={WHATSAPP_CONTACT_LINK}
           target="_blank"
