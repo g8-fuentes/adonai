@@ -35,7 +35,7 @@ export default function ProductCard({ product, qty, onQty, onOpenImage }) {
       </button>
 
       <div className="flex flex-1 flex-col gap-2 p-5">
-        <h3 className="font-serif text-xl font-bold leading-snug text-choco-700">{name}</h3>
+        <h3 className="font-soft text-lg font-semibold leading-snug tracking-wide text-choco-700 sm:text-xl">{name}</h3>
         <p className="text-sm text-choco-500">{description}</p>
         {bulk && (
           <p className="w-fit rounded-lg bg-lilac-100 px-2.5 py-1 text-xs font-bold text-lilac-700">
