@@ -36,7 +36,7 @@ export default function App() {
     const lines = items.map(
       (i) => `• ${i.qty}x ${i.product.name} (${formatBRL(i.price)} ${i.product.unit || 'un.'}) = ${formatBRL(i.subtotal)}`,
     )
-    const text = ['Olá, Doces Adonai! 💜 Gostaria de fazer um pedido:', '', ...lines, '', `*Total: ${formatBRL(total)}*`].join('\n')
+    const text = ['Olá, Doces Adonai! Gostaria de fazer um pedido:', '', ...lines, '', `*Total: ${formatBRL(total)}*`].join('\n')
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`
   }, [items, total])
 
