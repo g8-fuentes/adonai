@@ -1,0 +1,80 @@
+const img = (name) => `${import.meta.env.BASE_URL}img/${name}.webp`
+
+// Número de WhatsApp que recebe os pedidos (somente dígitos, com DDI 55 + DDD).
+export const WHATSAPP_NUMBER = '5514997303879'
+
+export const categories = [
+  { id: 'tortinhas', name: 'Tortinhas', emoji: '🥧' },
+  { id: 'surpresas', name: 'Surpresas de Uva', emoji: '🍇' },
+  { id: 'brownietone', name: 'Brownietone', emoji: '🍫' },
+  { id: 'docinhos', name: 'Docinhos', emoji: '🤍' },
+]
+
+export const products = [
+  {
+    id: 'tortinha-morango',
+    category: 'tortinhas',
+    name: 'Tortinha de geleia de morango',
+    description: 'Geleia de morango com creme de leite Ninho.',
+    price: 15,
+    images: [img('tortinha-morango')],
+  },
+  {
+    id: 'tortinha-amora',
+    category: 'tortinhas',
+    name: 'Tortinha de amora',
+    description: 'Camada de amora com creme de leite Ninho.',
+    price: 15,
+    images: [img('tortinha-amora')],
+  },
+  {
+    id: 'tortinha-maracuja',
+    category: 'tortinhas',
+    name: 'Tortinha de maracujá',
+    description: 'Maracujá com chocolate meio amargo.',
+    price: 15,
+    images: [img('tortinha-maracuja')],
+  },
+  {
+    id: 'surpresa-uva',
+    category: 'surpresas',
+    name: 'Surpresa de uva',
+    description: 'Uva com creme de leite Ninho e chocolate.',
+    price: 15,
+    images: [img('surpresa-uva')],
+  },
+  {
+    id: 'travessa-uva',
+    category: 'surpresas',
+    name: 'Travessa de surpresa de uva 1,5L',
+    description: 'Travessa de 1,5 litro de surpresa de uva com creme de Ninho. Ideal para compartilhar.',
+    price: 84.9,
+    badge: 'Para compartilhar',
+    images: [img('travessa-uva')],
+  },
+  {
+    id: 'brownietone',
+    category: 'brownietone',
+    name: 'Brownietone',
+    description: 'O queridinho da casa, coberto de chocolate.',
+    price: 25,
+    // Acima de 5 unidades, cada uma sai por R$ 20
+    bulk: { minQty: 6, price: 20, label: 'Acima de 5 unidades: R$ 20 cada' },
+    badge: 'Favorito',
+    images: [img('brownietone-2'), img('brownietone')],
+  },
+  {
+    id: 'brigadeiro-ninho-uva',
+    category: 'docinhos',
+    name: 'Brigadeiro de Ninho com uva verde',
+    description: 'Brigadeiro de leite Ninho recheado com uva verde.',
+    price: 13,
+    images: [img('brigadeiro-ninho-uva')],
+  },
+]
+
+export const unitPrice = (product, qty) =>
+  product.bulk && qty >= product.bulk.minQty ? product.bulk.price : product.price
+
+export const formatBRL = (value) =>
+  value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })
