@@ -47,7 +47,7 @@ export default function CartSheet({ open, onClose, items, total, onQty, orderLin
               <div className="min-w-0 flex-1">
                 <p className="truncate font-bold">{product.name}</p>
                 <p className="text-sm text-choco-500">
-                  {formatBRL(price)} un. · <span className="font-semibold text-lilac-600">{formatBRL(subtotal)}</span>
+                  {formatBRL(price)} {product.unit || 'un.'} · <span className="font-semibold text-lilac-600">{formatBRL(subtotal)}</span>
                 </p>
               </div>
               <QtyControl size="sm" qty={qty} onQty={(q) => onQty(product.id, q)} />
