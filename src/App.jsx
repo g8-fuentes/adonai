@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { categories, products, unitPrice, formatBRL, WHATSAPP_NUMBER } from './data/menu'
+import { categories, products, unitPrice, formatBRL, WHATSAPP_NUMBER, WHATSAPP_CONTACT_LINK } from './data/menu'
 import Header from './components/Header'
 import CategoryNav from './components/CategoryNav'
 import ProductCard from './components/ProductCard'
@@ -76,7 +76,7 @@ export default function App() {
           <p className="font-script text-3xl text-lilac-600">Doces Adonai</p>
           <p>Sabor que transforma momentos em memórias</p>
           <a
-            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Oi, vim pelo site e queria saber mais.')}`}
+            href={WHATSAPP_CONTACT_LINK}
             target="_blank"
             rel="noreferrer"
             className="mt-2 font-semibold text-lilac-600 underline-offset-4 hover:underline"

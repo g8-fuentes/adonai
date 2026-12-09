@@ -2,6 +2,7 @@ const img = (name) => `${import.meta.env.BASE_URL}img/${name}.webp`
 
 // Número de WhatsApp que recebe os pedidos (somente dígitos, com DDI 55 + DDD).
 export const WHATSAPP_NUMBER = '5514997303879'
+export const WHATSAPP_CONTACT_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Oi, vim pelo site e queria saber mais.')}`
 
 export const categories = [
   { id: 'tortinhas', name: 'Tortinhas', emoji: '🥧' },
