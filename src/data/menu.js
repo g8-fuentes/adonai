@@ -6,7 +6,7 @@ export const WHATSAPP_CONTACT_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${en
 
 export const categories = [
   { id: 'tortinhas', name: 'Tortinhas', emoji: '🥧' },
-  { id: 'surpresas', name: 'Surpresas de Uva', emoji: '🍇' },
+  { id: 'surpresas', name: 'Surpresas de uva', emoji: '🍇' },
   { id: 'brownietone', name: 'Brownietone', emoji: '🍫' },
   { id: 'docinhos', name: 'Docinhos', emoji: '🤍' },
 ]
@@ -47,8 +47,8 @@ export const products = [
   {
     id: 'travessa-uva',
     category: 'surpresas',
-    name: 'Travessa de surpresa de uva 1,5L',
-    description: 'Travessa de 1,5 litro de surpresa de uva com creme de Ninho. Ideal para compartilhar.',
+    name: 'Travessa de surpresa de uva 1,5 L',
+    description: 'Travessa de 1,5 litro de surpresa de uva com creme de leite Ninho. Ideal para compartilhar.',
     price: 84.9,
     badge: 'Para compartilhar',
     images: [img('travessa-uva')],
