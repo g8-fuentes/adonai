@@ -18,6 +18,7 @@ export const products = [
     name: 'Tortinha de geleia de morango',
     description: 'Geleia de morango com creme de leite Ninho.',
     price: 15,
+    imagePosition: '50% 58%',
     images: [img('tortinha-morango')],
   },
   {
@@ -26,8 +27,8 @@ export const products = [
     name: 'Tortinha de amora',
     description: 'Camada de amora com creme de leite Ninho.',
     price: 15,
+    imagePosition: '50% 62%',
     images: [img('tortinha-amora')],
-    imagePosition: '50% 72%',
   },
   {
     id: 'tortinha-maracuja',
@@ -35,6 +36,7 @@ export const products = [
     name: 'Tortinha de maracujá',
     description: 'Maracujá com chocolate meio amargo.',
     price: 15,
+    imagePosition: '50% 72%',
     images: [img('tortinha-maracuja')],
   },
   {
@@ -43,6 +45,7 @@ export const products = [
     name: 'Surpresa de uva',
     description: 'Uva com creme de leite Ninho e chocolate.',
     price: 15,
+    imagePosition: '50% 75%',
     images: [img('surpresa-uva')],
   },
   {
@@ -52,6 +55,7 @@ export const products = [
     description: 'Travessa de 1,5 litro de surpresa de uva com creme de leite Ninho. Ideal para compartilhar.',
     price: 84.9,
     badge: 'Para compartilhar',
+    imagePosition: '50% 78%',
     images: [img('travessa-uva')],
   },
   {
@@ -63,6 +67,7 @@ export const products = [
     // Acima de 5 unidades, cada uma sai por R$ 20
     bulk: { minQty: 6, price: 20, label: 'Acima de 5 unidades: R$ 20 cada' },
     badge: 'Favorito',
+    imagePosition: '50% 30%',
     images: [img('brownietone-2'), img('brownietone')],
   },
   {
@@ -72,6 +77,7 @@ export const products = [
     description: 'Caixinha com 4 brigadeiros de leite Ninho recheados com uva verde.',
     unit: 'caixinha',
     price: 13,
+    imagePosition: '50% 72%',
     images: [img('brigadeiro-ninho-uva')],
   },
 ]
