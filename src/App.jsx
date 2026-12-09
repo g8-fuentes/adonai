@@ -76,7 +76,7 @@ export default function App() {
           <p className="font-script text-3xl text-lilac-600">Doces Adonai</p>
           <p>Sabor que transforma momentos em memórias</p>
           <a
-            href={`https://wa.me/${WHATSAPP_NUMBER}`}
+            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Oi, vim pelo site e queria saber mais.')}`}
             target="_blank"
             rel="noreferrer"
             className="mt-2 font-semibold text-lilac-600 underline-offset-4 hover:underline"
