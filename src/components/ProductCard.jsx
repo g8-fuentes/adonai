@@ -2,7 +2,7 @@ import { formatBRL } from '../data/menu'
 import QtyControl from './QtyControl'
 
 export default function ProductCard({ product, qty, onQty, onOpenImage }) {
-  const { name, description, price, images, badge, bulk, unit } = product
+  const { name, description, price, images, badge, bulk, unit, imagePosition } = product
   return (
     <article
       onClick={onOpenImage}
@@ -19,6 +19,7 @@ export default function ProductCard({ product, qty, onQty, onOpenImage }) {
         <img
           src={images[0]}
           alt={name}
+          style={imagePosition ? { objectPosition: imagePosition } : undefined}
           loading="lazy"
           className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
         />

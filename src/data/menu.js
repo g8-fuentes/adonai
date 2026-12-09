@@ -27,6 +27,7 @@ export const products = [
     description: 'Camada de amora com creme de leite Ninho.',
     price: 15,
     images: [img('tortinha-amora')],
+    imagePosition: '50% 72%',
   },
   {
     id: 'tortinha-maracuja',
