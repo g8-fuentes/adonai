@@ -1,6 +1,3 @@
-import { WHATSAPP_CONTACT_LINK } from '../data/menu'
-import WhatsAppIcon from './WhatsAppIcon'
-
 export default function Header() {
   const logo = `${import.meta.env.BASE_URL}img/logo.png`
   return (
@@ -22,15 +19,6 @@ export default function Header() {
           <p className="mt-3 max-w-md text-choco-500">
             Sabor que transforma momentos em memórias. Monte seu pedido e envie direto pelo WhatsApp. 💜
           </p>
-          <a
-            href={WHATSAPP_CONTACT_LINK}
-            target="_blank"
-            rel="noreferrer"
-            className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 font-extrabold text-white shadow-lg transition hover:brightness-95 active:scale-95"
-          >
-            <WhatsAppIcon className="h-6 w-6" />
-            Fale com a gente no WhatsApp
-          </a>
         </div>
       </div>
     </header>
