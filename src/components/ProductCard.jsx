@@ -30,7 +30,7 @@ export default function ProductCard({ product, qty, onQty, onOpenImage }) {
         )}
         {images.length > 1 && (
           <span className="absolute bottom-3 right-3 rounded-full bg-black/45 px-2.5 py-1 text-xs font-semibold text-white">
-            +{images.length - 1} foto
+            +{images.length - 1} {images.length > 2 ? 'fotos' : 'foto'}
           </span>
         )}
       </button>

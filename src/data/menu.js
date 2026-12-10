@@ -67,8 +67,8 @@ export const products = [
     // Acima de 5 unidades, cada uma sai por R$ 20
     bulk: { minQty: 6, price: 20, label: 'Acima de 5 unidades: R$ 20 cada' },
     badge: 'Favorito',
-    imagePosition: '50% 30%',
-    images: [img('brownietone-2'), img('brownietone')],
+    imagePosition: '50% 78%',
+    images: [img('brownietone-natal'), img('brownietone-recheio'), img('brownietone-2'), img('brownietone')],
   },
   {
     id: 'brigadeiro-ninho-uva',
